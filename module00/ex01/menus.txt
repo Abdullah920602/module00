@@ -1,0 +1,59 @@
+FOOD SPOTTED IN THE FRIDGE
+-Skyr
+-Yogurt
+-Milk and almond milk
+-Cheese and soft cheese
+-Eggs
+-Strawberries, grapes and pineapple
+-Apples, pears and oranges
+-Lettuce and salad greens
+-Carrots and peppers
+-Tomatoes
+-Packaged meat or poultry
+-Deli meat
+-Prepared salad and leftovers
+-Ketchup, mustard, mayonnaise and pickles
+-Orange juice, cola, bottled water and sparkling water
+
+
+DINNERS FOR THE NEXT 5 DAYS
+| Day   |                 Dish                    | People |                     Fridge items used                        | Preparation time |
+|-------|-----------------------------------------|--------|--------------------------------------------------------------|------------------|
+| Day 1 |Tomato and cheese pasta with salad       | 4      |Tomatoes, cheese, salad greens                                |  25 min          |
+| Day 2 |Chicken and vegetable rice               | 4      |Chicken/poultry, carrots, peppers                             |  30 min          |
+| Day 3 |Lemon-herb chicken, rice and salad (Sam) | 5      |Chicken/poultry, tomatoes, lettuce, yogurt                    |  30 min          |
+| Day 4 |Cheese and vegetable omelette with bread | 4      |Cheese, peppers, tomatoes, salad                              |  20 min          |
+| Day 5 |Chicken and salad wraps                  | 4      |Leftover chicken, lettuce, tomatoes, cheese                   |  20 min          |
+
+
+SHOPPING LIST
+                                    
+Aisle: Meat & Poultry
+|---------Item------|Estimated price (JOD)|
+|Chicken, about 2 kg|     	6.00      |
+-------------------------------------------------------------------
+Aisle: Pasta, Rice & Bakery
+|----------Item----------|Estimated price (JOD)|
+|Pasta, 2 packets        |	    1.40       |
+|Rice, 1 kg              | 	    1.50       |
+|Tortilla wraps, 1 packet|	    1.50       |
+|Bread, 1 loaf           |	    0.50       |
+-------------------------------------------------------------------
+Aisle: Fruit & Vegetables
+|-------Item--------|Estimated price (JOD)|
+|Lemons, 4          |	    0.80          |
+|Cucumbers, 1 kg    |	    0.75          |
+|Garlic, 1 bulb     |	    0.25          |
+|Fresh herbs        |	    0.50          |
+-------------------------------------------------------------------
+Aisle: Dairy & Eggs
+|----------Item---------|Estimated price (JOD)|
+|Eggs, 12               |	2.00          |
+|Extra cheese, if needed|	1.50          |
+-------------------------------------------------------------------
+Aisle: Pantry & Seasonings
+|------------------Item---------------|Estimated price (JOD)|
+|Olive oil, small bottle (if needed)  |	       2.50         |
+|Dried herbs and seasoning (if needed)|	       1.00         |
+-------------------------------------------------------------------
+Total: 20.20 [JOD]

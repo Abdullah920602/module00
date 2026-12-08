@@ -1,0 +1,23 @@
+MESSAGE 1
+- Tool used:ChatGbt
+- Original prompt:Write me an email for my boss.
+- Result:Dear [Boss’s Name], I hope you are doing well; I wanted to update you on my work and discuss any priorities for this week.
+- Improved prompt:Write a short professional email to my manager, Marek, explaining that the AUBE lamp launch for Bazar Betelgeuse is facing problems and requesting a meeting to discuss solutions before the launch in six weeks.
+- Result:Dear Marek, the AUBE lamp launch for Bazar Betelgeuse is facing several problems, and I would like to discuss a plan to meet the deadline in six weeks.
+- What made the difference:The improved prompt includes the boss’s name, the project, the problem, and the deadline.
+
+MESSAGE 2
+- Tool used:ChatGbt
+- Original prompt:Give me a dinner idea.
+- Result:Try grilled chicken with rice and a fresh salad for a delicious and balanced dinner.
+- Improved prompt:Suggest a simple, delicious, nut-free dinner for four people, including my partner, our two children aged 9 and 6, and my friend Sam, who is visiting in three days and has a nut      allergy.
+- Result:I suggest making grilled chicken with rice and vegetables for four people, ensuring the meal contains no nuts because Sam is allergic.
+- What made the difference:The improved prompt includes the number of people, their ages, and the allergy requirement
+
+MESSAGE 3
+- Tool used:ChatGbt
+- Original prompt:Explain pensions.
+- Result:A pension is money you receive after retirement to help cover your living expenses, usually from savings, your employer, or the government.
+- Improved prompt:Explain pensions in simple language, including how they help people financially after retirement.
+- Result:A pension is money you receive after retirement to help cover living expenses, usually from your employer or government.
+- What made the difference:The improved prompt specifies the level of language and what information the explanation should include.
